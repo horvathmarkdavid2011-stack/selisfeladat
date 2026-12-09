@@ -1,0 +1,561 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVIGÁCIÓ */
+
+.menu {
+    width: 100%;
+    padding: 20px 6%;
+    background: #101010;
+    border-bottom: 2px solid #ff8c00;
+    box-shadow: 0 4px 25px rgba(255, 140, 0, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.menu nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.logo h1 {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: white;
+    cursor: pointer;
+}
+
+.logo span {
+    color: #ff8c00;
+    text-shadow: 0 0 15px #ff8c00;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.links a {
+    position: relative;
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: black;
+    background-color: rgba(255, 68, 0, 0.699);
+    padding: 10px;
+    border-radius: 20px;
+}
+
+/* PROFIL */
+
+.profiles {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#loginBtn {
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #ff8c00, #ffbd00);
+    border: none;
+    border-radius: 5px;
+    color: black;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#loginBtn:hover {
+    background: orangered;
+    border-radius: 20px;
+}
+
+#iconsprofieBtn {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #202020;
+    color: #ff9d00;
+    border: 1px solid #ff8c00;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#iconsprofieBtn span {
+    font-size: 28px;
+}
+
+#iconsprofieBtn:hover {
+    background: #ff8c00;
+    color: black;
+    border-radius: 20px;
+}
+
+#userEmail {
+    display: none;
+    color: #ff9d00;
+    font-size: 14px;
+    font-weight: bold;
+    max-width: 200px;
+    overflow-wrap: anywhere;
+}
+
+#logoutBtn {
+    display: none;
+    padding: 11px 18px;
+    background: #ff4500;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#logoutBtn:hover {
+    background: #cc3300;
+    transform: translateY(-2px);
+}
+
+/* RÓLUNK */
+
+.rolunk {
+    width: 100%;
+    min-height: 550px;
+    margin-top: 50px;
+    padding: 80px 10%;
+
+    background-image: url("images/kep1.png.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.rolunk::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.45)
+    );
+}
+
+.rolunk > * {
+    position: relative;
+    z-index: 1;
+}
+
+.rolunk .tartalom {
+    max-width: 850px;
+    margin: auto;
+}
+
+.rolunk h1 {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    color: #ff8c00;
+    text-transform: uppercase;
+    text-shadow: 0 0 20px rgba(255, 140, 0, 0.4);
+}
+
+.rolunk p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #eeeeee;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.rolunk .kiemelt {
+    color: #ff9d00;
+    font-weight: bold;
+}
+
+/* SUPPORT GOMB */
+
+.gomb {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+}
+
+.supportBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 45px;
+    background: linear-gradient(135deg, #ff8c00, #ffbd00);
+    color: #080808;
+    border: 2px solid #ff8c00;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(255, 140, 0, 0.3);
+}
+
+.supportBtn:hover {
+    background: transparent;
+    color: #ff8c00;
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(255, 140, 0, 0.7);
+}
+
+.supportBtn:active {
+    transform: scale(0.95);
+}
+
+/* GYAKORI HIBÁK */
+
+.gyakorihibak {
+    width: 100%;
+    padding: 80px 8%;
+    background: #080808;
+    text-align: center;
+}
+
+.hibak-tartalom {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.gyakorihibak h1 {
+    font-size: 42px;
+    color: #ff8c00;
+    font-weight: 900;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.bevezeto {
+    color: #aaa;
+    font-size: 17px;
+    margin-bottom: 50px;
+    line-height: 1.8;
+}
+
+.hiba-kartya {
+    background: #141414;
+    border: 1px solid #292929;
+    border-left: 4px solid #ff8c00;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 20px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.hiba-kartya:hover {
+    transform: translateY(-5px);
+    border-color: #ff8c00;
+    box-shadow: 0 5px 25px rgba(255, 140, 0, 0.15);
+}
+
+.hiba-kartya h2 {
+    color: #ff9d00;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.hiba-kartya p {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* LOGIN HÁTTÉR */
+
+.login-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    z-index: 9999;
+}
+
+.login-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* LOGIN DOBOZ */
+
+.login-box {
+    position: relative;
+    width: 350px;
+    max-width: calc(100% - 30px);
+    padding: 40px;
+    background: #181818;
+    border: 1px solid #333;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    transform: scale(0.8);
+    transition: 0.3s ease;
+    box-shadow: 0 0 30px rgba(255, 140, 0, 0.12);
+}
+
+.login-modal.active .login-box {
+    transform: scale(1);
+}
+
+.login-box h1 {
+    margin-bottom: 30px;
+    font-size: 25px;
+    color: #ff8c00;
+}
+
+/* BEZÁRÓ GOMB */
+
+.close-login {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-login:hover {
+    color: #ff8c00;
+}
+
+/* INPUT MEZŐK */
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    background: #252525;
+    border: 1px solid #444;
+    border-radius: 7px;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.login-box input:focus {
+    border-color: #ff8c00;
+    box-shadow: 0 0 8px rgba(255, 140, 0, 0.2);
+}
+
+/* LOGIN GOMB */
+
+.submit-login {
+    width: 100%;
+    padding: 13px;
+    background: orangered;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-login:hover {
+    background: rgba(187, 59, 12, 0.9);
+}
+
+.submit-login:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ÜZENETEK */
+
+#loginMessage {
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* REGISZTRÁCIÓ */
+
+.register-text {
+    margin-top: 22px;
+    color: #aaa;
+    font-size: 13px;
+}
+
+#registerBtn {
+    margin-top: 8px;
+    background: transparent;
+    border: none;
+    color: #ff8c00;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+#registerBtn:hover {
+    color: #ffbd00;
+    text-decoration: underline;
+}
+
+/* MOBIL NÉZET */
+
+@media (max-width: 750px) {
+
+    .menu {
+        padding: 15px 4%;
+    }
+
+    .menu nav {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .logo h1 {
+        font-size: 30px;
+    }
+
+    .links {
+        gap: 20px;
+    }
+
+    .links a {
+        font-size: 12px;
+    }
+
+    .profiles {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    #loginBtn {
+        padding: 10px 15px;
+    }
+
+    #userEmail {
+        font-size: 11px;
+        max-width: 120px;
+    }
+
+    #logoutBtn {
+        padding: 9px;
+        font-size: 10px;
+    }
+
+    .rolunk {
+        min-height: 450px;
+        padding: 60px 6%;
+    }
+
+    .rolunk h1 {
+        font-size: 35px;
+    }
+
+    .rolunk p {
+        font-size: 15px;
+    }
+
+    .gyakorihibak {
+        padding: 60px 5%;
+    }
+
+    .gyakorihibak h1 {
+        font-size: 30px;
+    }
+
+    .hiba-kartya {
+        padding: 22px;
+    }
+
+    .login-box {
+        padding: 35px 25px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .menu nav {
+        justify-content: center;
+    }
+
+    .profiles {
+        justify-content: center;
+    }
+
+    .links {
+        gap: 15px;
+    }
+
+}
+
+
+.switch-auth {
+    margin-top: 20px;
+    text-align: center;
+    color: white;
+    font-size: 14px;
+}
+
+.switch-auth a {
+    color: #4caf50;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.switch-auth a:hover {
+    color: #81c784;
+    text-decoration: underline;
+}
+
+.submit-login:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+

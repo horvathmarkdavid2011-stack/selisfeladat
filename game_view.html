@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="game_view.css">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+
+    <title>Game - Gamestore</title>
+</head>
+
+<body>
+
+    <!-- NAVIGÁCIÓ -->
+    <header class="menu">
+        <nav>
+
+            <a href="index.html">
+                <div class="logo">
+                    <h1>GR <span>.</span></h1>
+                </div>
+            </a>
+
+            <div class="links">
+                <a href="index.html">HOME</a>
+                <a href="suppchat.html" class="active">SUPPORT CHAT</a>
+            </div>
+
+            <div class="profiles">
+                <span id="userEmail"></span>
+
+                <button id="logoutBtn">
+                    KIJELENTKEZÉS
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- GAME CONTENT -->
+    <main class="game-page">
+
+        <div id="gameContent">
+
+            <div class="game-container">
+
+                <div class="game-cover">
+                    <img id="gameImage" src="" alt="Game cover">
+                </div>
+
+                <div class="game-information">
+
+                    <span class="game-category" id="gameCategory">
+                        GAME
+                    </span>
+
+                    <h1 id="gameName">Játék neve</h1>
+
+                    <p class="game-description" id="gameDescription">
+                        Játék leírása...
+                    </p>
+
+                    <div class="game-price" id="gamePrice">
+                        Free
+                    </div>
+
+                    <div class="game-buttons">
+                        <button class="buyBtn" id="buyBtn">
+                            <span class="material-symbols-outlined">
+                                shopping_cart
+                            </span>
+                            BUY NOW
+                        </button>
+
+                        <button class="wishlistBtn" id="wishlistBtn">
+                            <span class="material-symbols-outlined">
+                                favorite
+                            </span>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- GAME DETAILS -->
+            <section class="game-details">
+
+                <h2>GAME INFORMATION</h2>
+
+                <div class="game-details-grid">
+
+                    <div class="game-detail">
+                        <span>Developer</span>
+                        <h3 id="gameDeveloper">Unknown</h3>
+                    </div>
+
+                    <div class="game-detail">
+                        <span>Publisher</span>
+                        <h3 id="gamePublisher">Unknown</h3>
+                    </div>
+
+                    <div class="game-detail">
+                        <span>Release date</span>
+                        <h3 id="gameRelease">Unknown</h3>
+                    </div>
+
+                    <div class="game-detail">
+                        <span>Genre</span>
+                        <h3 id="gameGenre">Unknown</h3>
+                    </div>
+
+                    <div class="game-detail">
+                        <span>Platform</span>
+                        <h3 id="gamePlatform">Unknown</h3>
+                    </div>
+
+                    <div class="game-detail">
+                        <span>Rating</span>
+                        <h3 id="gameRating">Unknown</h3>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- ERROR -->
+        <div id="gameError" class="game-error" hidden>
+            <span class="material-symbols-outlined">error</span>
+            <h1>GAME NOT FOUND</h1>
+            <p>A keresett játék nem található az adatbázisban.</p>
+            <a href="index.html">BACK TO STORE</a>
+        </div>
+
+    </main>
+
+    <script src="games.js"></script>
+    <script src="game_view.js"></script>
+
+</body>
+</html>

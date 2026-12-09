@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GR - Support Chat</title>
+
+    <link rel="stylesheet" href="chat.css">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+</head>
+
+<body>
+
+    <!-- NAVIGÁCIÓ -->
+    <header class="menu">
+        <nav>
+
+            <div class="logo">
+                <h1>GR <span>.</span></h1>
+            </div>
+
+            <div class="links">
+                <a href="support.html">HOME</a>
+                <a href="suppchat.html" class="active">SUPPORT CHAT</a>
+            </div>
+
+            <div class="profiles">
+                <span id="userEmail"></span>
+
+                <button id="logoutBtn">
+                    KIJELENTKEZÉS
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- VISSZA GOMB -->
+    <div class="back-container">
+        <a href="support.html" class="backBtn">
+            <span class="material-symbols-outlined">
+                arrow_back
+            </span>
+            VISSZA A FŐOLDALRA
+        </a>
+    </div>
+
+    <!-- CHAT -->
+    <main class="chat-page">
+
+        <div class="chat-header">
+            <div>
+                <h1>SUPPORT <span>CHAT</span></h1>
+                <p>Ügyfélszolgálat - Segítünk, amiben csak tudunk!</p>
+            </div>
+
+            <div class="online-status">
+                <span class="status-dot"></span>
+                ONLINE RENDSZER
+            </div>
+        </div>
+
+        <!-- FELHASZNÁLÓI CHAT -->
+        <section id="userChat" class="chat-layout" hidden>
+
+            <div class="chat-info">
+                <span class="material-symbols-outlined">
+                    support_agent
+                </span>
+
+                <div>
+                    <h2>GR Ügyfélszolgálat</h2>
+                    <p>Írd meg nekünk a problémádat!</p>
+                </div>
+            </div>
+
+            <div id="userMessages" class="messages">
+                <div class="welcome-message">
+                    Üdvözlünk a GR Support rendszerében!<br>
+                    Miben segíthetünk?
+                </div>
+            </div>
+
+            <form id="userMessageForm" class="message-form">
+
+                <input
+                    type="text"
+                    id="userMessageInput"
+                    placeholder="Írd ide az üzeneted..."
+                    maxlength="2000"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="userSendBtn">
+                    <span class="material-symbols-outlined">
+                        send
+                    </span>
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- ADMIN FELÜLET -->
+        <section id="adminPanel" class="admin-layout" hidden>
+
+            <aside class="conversation-sidebar">
+
+                <div class="sidebar-header">
+                    <h2>ÜZENETEK</h2>
+                    <span class="material-symbols-outlined">
+                        forum
+                    </span>
+                </div>
+
+                <div id="conversationList" class="conversation-list">
+                    <p class="empty-text">
+                        Beszélgetések betöltése...
+                    </p>
+                </div>
+
+            </aside>
+
+            <div class="admin-chat">
+
+                <div class="admin-chat-header">
+                    <div>
+                        <h2 id="selectedUser">Válassz beszélgetést</h2>
+                        <p id="selectedEmail">
+                            Beérkező support üzenetek
+                        </p>
+                    </div>
+
+                    <span class="material-symbols-outlined">
+                        support_agent
+                    </span>
+                </div>
+
+                <div id="adminMessages" class="messages">
+                    <div class="welcome-message">
+                        Válassz ki egy felhasználót a bal oldali listából!
+                    </div>
+                </div>
+
+                <form id="adminMessageForm" class="message-form">
+
+                    <input
+                        type="text"
+                        id="adminMessageInput"
+                        placeholder="Válasz írása..."
+                        maxlength="2000"
+                        autocomplete="off"
+                        required
+                        disabled
+                    >
+
+                    <button type="submit" id="adminSendBtn" disabled>
+                        <span class="material-symbols-outlined">
+                            send
+                        </span>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <p id="chatStatus" class="chat-status"></p>
+
+    </main>
+
+    <script type="module" src="chat.js"></script>
+
+</body>
+</html>
